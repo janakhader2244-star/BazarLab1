@@ -32,8 +32,6 @@ services:
 
 volumes:
   bazar_catalog_data:
-    external: true
+    name: bazar_catalog_data
 
   bazar_order_data:
-
-
