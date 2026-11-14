@@ -1,0 +1,13 @@
+=== Bazar.com Test Output ===
+1. Search
+[{"id":1,"title":"How to get a good grade in DOS in 40 minutes a day"},{"id":2,"title":"RPCs for Noobs"}]
+
+2. Book Information
+{"price":50.0,"quantity":6,"title":"RPCs for Noobs"}
+
+3. Purchase
+{"item_id":2,"message":"Purchase successful","title":"RPCs for Noobs"}
+
+4. Stock After Purchase
+{"price":50.0,"quantity":5,"title":"RPCs for Noobs"}
+

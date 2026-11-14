@@ -1,0 +1,98 @@
+catalog-1  |  * Serving Flask app 'app'
+catalog-1  |  * Debug mode: off
+catalog-1  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+catalog-1  |  * Running on all addresses (0.0.0.0)
+catalog-1  |  * Running on http://127.0.0.1:5001
+catalog-1  |  * Running on http://172.18.0.2:5001
+catalog-1  | [33mPress CTRL+C to quit[0m
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 08:47:43] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:47:55] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:47:55] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 08:48:12] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.1 - - [14/Nov/2026 08:56:34] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:56:40] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.1 - - [14/Nov/2026 08:56:57] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 08:57:00] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "[31m[1mPUT /update/2 HTTP/1.1[0m" 409 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "[31m[1mPUT /update/2 HTTP/1.1[0m" 409 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 08:57:50] "[31m[1mPUT /update/2 HTTP/1.1[0m" 409 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 08:57:57] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.1 - - [14/Nov/2026 08:58:40] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 08:58:42] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 09:20:12] "GET /search/distributed%20systems HTTP/1.1" 200 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 09:20:12] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 09:20:12] "GET /info/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.3 - - [14/Nov/2026 09:20:12] "PUT /update/2 HTTP/1.1" 200 -
+catalog-1  | 172.18.0.4 - - [14/Nov/2026 09:20:12] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  |  * Serving Flask app 'app'
+frontend-1  |  * Debug mode: off
+frontend-1  | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+frontend-1  |  * Running on all addresses (0.0.0.0)
+frontend-1  |  * Running on http://127.0.0.1:5000
+frontend-1  |  * Running on http://172.18.0.4:5000
+frontend-1  | [33mPress CTRL+C to quit[0m
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:47:43] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:47:55] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:48:12] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:56:40] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:00] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:57:57] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 08:58:42] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 09:20:12] "GET /search/distributed%20systems HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 09:20:12] "GET /info/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 09:20:12] "POST /purchase/2 HTTP/1.1" 200 -
+frontend-1  | 172.18.0.1 - - [14/Nov/2026 09:20:12] "GET /info/2 HTTP/1.1" 200 -
+order-1     |  * Serving Flask app 'app'
+order-1     |  * Debug mode: off
+order-1     | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+order-1     |  * Running on all addresses (0.0.0.0)
+order-1     |  * Running on http://127.0.0.1:5002
+order-1     |  * Running on http://172.18.0.3:5002
+order-1     | [33mPress CTRL+C to quit[0m
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:47:55] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:56:40] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "POST /purchase/2 HTTP/1.1" 200 -
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+order-1     | 172.18.0.4 - - [14/Nov/2026 08:57:50] "[31m[1mPOST /purchase/2 HTTP/1.1[0m" 409 -
+order-1     | bought book RPCs for Noobs
+order-1     | 172.18.0.4 - - [14/Nov/2026 09:20:12] "POST /purchase/2 HTTP/1.1" 200 -
