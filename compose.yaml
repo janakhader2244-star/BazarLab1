@@ -1,37 +1,74 @@
-
 services:
-
-  catalog:
+  catalog1:
     build: ./catalog
     ports:
       - "5001:5001"
+    environment:
+      CATALOG_ROLE: primary
+      PRIMARY_URL: http://catalog1:5001
+      BACKUP_URL: http://catalog2:5001
+      FRONTEND_URL: http://frontend:5000
     volumes:
-      - bazar_catalog_data:/app/data
+      - catalog1_data:/app/data
 
-  order:
+  catalog2:
+    build: ./catalog
+    ports:
+      - "5003:5001"
+    environment:
+      CATALOG_ROLE: backup
+      PRIMARY_URL: http://catalog1:5001
+      BACKUP_URL: http://catalog2:5001
+      FRONTEND_URL: http://frontend:5000
+    volumes:
+      - catalog2_data:/app/data
+
+  order1:
     build: ./order
     ports:
       - "5002:5002"
     environment:
-      CATALOG_URL: http://catalog:5001
+      CATALOG_URL: http://catalog1:5001
+      ORDER_ROLE: primary
+      PRIMARY_ORDER_URL: http://order1:5002
+      BACKUP_ORDER_URL: http://order2:5002
     volumes:
-      - bazar_order_data:/app/data
+      - order1_data:/app/data
     depends_on:
-      - catalog
+      - catalog1
+      - catalog2
+
+  order2:
+    build: ./order
+    ports:
+      - "5004:5002"
+    environment:
+      CATALOG_URL: http://catalog2:5001
+      ORDER_ROLE: backup
+      PRIMARY_ORDER_URL: http://order1:5002
+      BACKUP_ORDER_URL: http://order2:5002
+    volumes:
+      - order2_data:/app/data
+    depends_on:
+      - catalog1
+      - catalog2
 
   frontend:
     build: ./frontend
     ports:
       - "5000:5000"
     environment:
-      CATALOG_URL: http://catalog:5001
-      ORDER_URL: http://order:5002
+      CATALOG_URLS: "http://catalog1:5001,http://catalog2:5001"
+      ORDER_URLS: "http://order1:5002,http://order2:5002"
+      CACHE_ENABLED: "true"
     depends_on:
-      - catalog
-      - order
+      - catalog1
+      - catalog2
+      - order1
+      - order2
 
 volumes:
-  bazar_catalog_data:
-    name: bazar_catalog_data
-
-  bazar_order_data:
+  catalog1_data:
+  catalog2_data:
+  order1_data:
+  order2_data:

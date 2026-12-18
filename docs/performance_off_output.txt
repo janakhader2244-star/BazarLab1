@@ -1,0 +1,61 @@
+=== BAZAR PERFORMANCE TEST ===
+Cache enabled: false
+Initial stock: 6
+Initial price: 50.0
+
+Running book information query test...
+Running search query test...
+Running purchase test...
+Running cache consistency test...
+
+Final stock: 6
+Final price: 50.0
+
+=== PERFORMANCE RESULTS ===
+
+Book Info Query
+Requests: 100
+Average: 16.0422 ms
+Minimum: 7.6096 ms
+Maximum: 69.8969 ms
+
+Search Query
+Requests: 100
+Average: 16.4236 ms
+Minimum: 9.2849 ms
+Maximum: 35.8313 ms
+
+Purchase
+Requests: 20
+Average: 81.1427 ms
+Minimum: 53.3537 ms
+Maximum: 155.0946 ms
+
+Cache Invalidation
+Requests: 20
+Average: 4.8754 ms
+Minimum: 2.7690 ms
+Maximum: 8.0120 ms
+
+Catalog Update
+Requests: 20
+Average: 63.7152 ms
+Minimum: 20.4734 ms
+Maximum: 258.4458 ms
+
+Query After Update
+Requests: 20
+Average: 16.2269 ms
+Minimum: 7.5659 ms
+Maximum: 33.7007 ms
+
+Repeated Query
+Requests: 20
+Average: 16.4796 ms
+Minimum: 7.5025 ms
+Maximum: 46.7059 ms
+
+Summary saved to: docs/performance_off.csv
+Raw measurements saved to: docs/performance_samples_off.csv
+
+PERFORMANCE TEST COMPLETED

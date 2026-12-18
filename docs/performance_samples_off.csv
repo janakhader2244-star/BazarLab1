@@ -1,0 +1,301 @@
+Cache Mode,Experiment,Trial,Latency (ms)
+off,Book Info Query,1,12.7147
+off,Book Info Query,2,16.1066
+off,Book Info Query,3,18.4729
+off,Book Info Query,4,40.0211
+off,Book Info Query,5,21.676
+off,Book Info Query,6,66.5352
+off,Book Info Query,7,69.8969
+off,Book Info Query,8,38.3347
+off,Book Info Query,9,14.7056
+off,Book Info Query,10,16.7852
+off,Book Info Query,11,12.3425
+off,Book Info Query,12,13.4099
+off,Book Info Query,13,17.4171
+off,Book Info Query,14,19.4873
+off,Book Info Query,15,20.8822
+off,Book Info Query,16,19.5043
+off,Book Info Query,17,22.1084
+off,Book Info Query,18,18.9735
+off,Book Info Query,19,15.0892
+off,Book Info Query,20,34.9414
+off,Book Info Query,21,65.3036
+off,Book Info Query,22,16.2802
+off,Book Info Query,23,20.0288
+off,Book Info Query,24,27.3595
+off,Book Info Query,25,32.2986
+off,Book Info Query,26,17.9467
+off,Book Info Query,27,10.4781
+off,Book Info Query,28,22.3256
+off,Book Info Query,29,38.3865
+off,Book Info Query,30,36.6821
+off,Book Info Query,31,20.0282
+off,Book Info Query,32,49.3571
+off,Book Info Query,33,17.1096
+off,Book Info Query,34,19.0714
+off,Book Info Query,35,13.947
+off,Book Info Query,36,15.805
+off,Book Info Query,37,16.7875
+off,Book Info Query,38,9.9552
+off,Book Info Query,39,8.5992
+off,Book Info Query,40,9.2017
+off,Book Info Query,41,9.9301
+off,Book Info Query,42,9.066
+off,Book Info Query,43,9.425
+off,Book Info Query,44,9.6925
+off,Book Info Query,45,10.04
+off,Book Info Query,46,8.8242
+off,Book Info Query,47,8.735
+off,Book Info Query,48,8.177
+off,Book Info Query,49,8.2615
+off,Book Info Query,50,8.3758
+off,Book Info Query,51,8.1014
+off,Book Info Query,52,9.2636
+off,Book Info Query,53,30.1141
+off,Book Info Query,54,8.7949
+off,Book Info Query,55,8.9422
+off,Book Info Query,56,12.6974
+off,Book Info Query,57,8.9478
+off,Book Info Query,58,10.2438
+off,Book Info Query,59,10.643
+off,Book Info Query,60,14.064
+off,Book Info Query,61,10.4382
+off,Book Info Query,62,11.0906
+off,Book Info Query,63,10.8221
+off,Book Info Query,64,10.2723
+off,Book Info Query,65,12.1843
+off,Book Info Query,66,10.2725
+off,Book Info Query,67,12.7978
+off,Book Info Query,68,9.1751
+off,Book Info Query,69,8.8003
+off,Book Info Query,70,8.9051
+off,Book Info Query,71,8.9996
+off,Book Info Query,72,8.6642
+off,Book Info Query,73,8.9576
+off,Book Info Query,74,9.1853
+off,Book Info Query,75,10.3991
+off,Book Info Query,76,11.8627
+off,Book Info Query,77,21.3071
+off,Book Info Query,78,9.3887
+off,Book Info Query,79,13.8991
+off,Book Info Query,80,14.0096
+off,Book Info Query,81,11.2226
+off,Book Info Query,82,8.265
+off,Book Info Query,83,7.6096
+off,Book Info Query,84,8.0698
+off,Book Info Query,85,7.6527
+off,Book Info Query,86,7.7476
+off,Book Info Query,87,7.8907
+off,Book Info Query,88,9.1521
+off,Book Info Query,89,8.3575
+off,Book Info Query,90,8.8195
+off,Book Info Query,91,9.3052
+off,Book Info Query,92,9.8977
+off,Book Info Query,93,10.2151
+off,Book Info Query,94,9.7244
+off,Book Info Query,95,11.1422
+off,Book Info Query,96,12.0285
+off,Book Info Query,97,12.0383
+off,Book Info Query,98,12.6648
+off,Book Info Query,99,12.568
+off,Book Info Query,100,9.7266
+off,Search Query,1,10.8707
+off,Search Query,2,12.4288
+off,Search Query,3,14.0738
+off,Search Query,4,25.4244
+off,Search Query,5,31.1732
+off,Search Query,6,30.9253
+off,Search Query,7,29.8232
+off,Search Query,8,15.2318
+off,Search Query,9,23.2256
+off,Search Query,10,14.5527
+off,Search Query,11,13.5819
+off,Search Query,12,26.7075
+off,Search Query,13,30.162
+off,Search Query,14,13.9125
+off,Search Query,15,14.1218
+off,Search Query,16,15.5629
+off,Search Query,17,32.5549
+off,Search Query,18,15.4719
+off,Search Query,19,14.8959
+off,Search Query,20,14.8507
+off,Search Query,21,15.1357
+off,Search Query,22,13.9265
+off,Search Query,23,15.0759
+off,Search Query,24,15.0843
+off,Search Query,25,14.3758
+off,Search Query,26,15.1192
+off,Search Query,27,14.4071
+off,Search Query,28,21.5618
+off,Search Query,29,14.254
+off,Search Query,30,14.2546
+off,Search Query,31,15.0374
+off,Search Query,32,15.0669
+off,Search Query,33,14.998
+off,Search Query,34,15.0123
+off,Search Query,35,13.41
+off,Search Query,36,13.421
+off,Search Query,37,15.819
+off,Search Query,38,14.3302
+off,Search Query,39,14.3291
+off,Search Query,40,14.2077
+off,Search Query,41,14.735
+off,Search Query,42,15.5669
+off,Search Query,43,14.6749
+off,Search Query,44,13.68
+off,Search Query,45,16.2558
+off,Search Query,46,14.0269
+off,Search Query,47,14.4644
+off,Search Query,48,14.7165
+off,Search Query,49,11.6184
+off,Search Query,50,11.391
+off,Search Query,51,14.7145
+off,Search Query,52,29.9555
+off,Search Query,53,16.1266
+off,Search Query,54,9.2849
+off,Search Query,55,10.7304
+off,Search Query,56,14.4352
+off,Search Query,57,31.4007
+off,Search Query,58,13.1776
+off,Search Query,59,14.023
+off,Search Query,60,14.5022
+off,Search Query,61,33.5142
+off,Search Query,62,15.353
+off,Search Query,63,14.8107
+off,Search Query,64,14.6124
+off,Search Query,65,35.8313
+off,Search Query,66,16.5916
+off,Search Query,67,14.8282
+off,Search Query,68,15.119
+off,Search Query,69,14.6711
+off,Search Query,70,14.1933
+off,Search Query,71,13.8025
+off,Search Query,72,15.3637
+off,Search Query,73,14.1355
+off,Search Query,74,13.6856
+off,Search Query,75,14.7673
+off,Search Query,76,14.9448
+off,Search Query,77,15.2865
+off,Search Query,78,33.6736
+off,Search Query,79,13.4969
+off,Search Query,80,15.512
+off,Search Query,81,14.3152
+off,Search Query,82,13.5681
+off,Search Query,83,13.6239
+off,Search Query,84,14.4555
+off,Search Query,85,13.5549
+off,Search Query,86,15.1461
+off,Search Query,87,13.9307
+off,Search Query,88,14.2769
+off,Search Query,89,13.6106
+off,Search Query,90,14.1308
+off,Search Query,91,13.5281
+off,Search Query,92,13.978
+off,Search Query,93,13.4407
+off,Search Query,94,14.159
+off,Search Query,95,14.9496
+off,Search Query,96,14.2199
+off,Search Query,97,13.8485
+off,Search Query,98,14.4156
+off,Search Query,99,13.8707
+off,Search Query,100,13.2874
+off,Purchase,1,81.615
+off,Purchase,2,80.0872
+off,Purchase,3,66.71
+off,Purchase,4,83.4261
+off,Purchase,5,76.0535
+off,Purchase,6,109.3311
+off,Purchase,7,82.0024
+off,Purchase,8,155.0946
+off,Purchase,9,73.6658
+off,Purchase,10,57.1045
+off,Purchase,11,70.6875
+off,Purchase,12,105.1963
+off,Purchase,13,64.9151
+off,Purchase,14,105.0079
+off,Purchase,15,111.6658
+off,Purchase,16,66.7508
+off,Purchase,17,54.2325
+off,Purchase,18,60.2049
+off,Purchase,19,53.3537
+off,Purchase,20,65.7501
+off,Cache Invalidation,1,4.11
+off,Cache Invalidation,2,5.484
+off,Cache Invalidation,3,4.364
+off,Cache Invalidation,4,3.987
+off,Cache Invalidation,5,4.426
+off,Cache Invalidation,6,4.434
+off,Cache Invalidation,7,3.815
+off,Cache Invalidation,8,2.769
+off,Cache Invalidation,9,4.41
+off,Cache Invalidation,10,5.289
+off,Cache Invalidation,11,2.837
+off,Cache Invalidation,12,5.32
+off,Cache Invalidation,13,5.647
+off,Cache Invalidation,14,6.043
+off,Cache Invalidation,15,5.218
+off,Cache Invalidation,16,8.012
+off,Cache Invalidation,17,3.889
+off,Cache Invalidation,18,5.011
+off,Cache Invalidation,19,6.209
+off,Cache Invalidation,20,6.234
+off,Catalog Update,1,41.116
+off,Catalog Update,2,44.8187
+off,Catalog Update,3,258.4458
+off,Catalog Update,4,255.9273
+off,Catalog Update,5,74.1525
+off,Catalog Update,6,37.4727
+off,Catalog Update,7,30.4507
+off,Catalog Update,8,23.1958
+off,Catalog Update,9,62.6725
+off,Catalog Update,10,26.655
+off,Catalog Update,11,20.4734
+off,Catalog Update,12,33.282
+off,Catalog Update,13,52.558
+off,Catalog Update,14,39.6251
+off,Catalog Update,15,36.3012
+off,Catalog Update,16,54.5318
+off,Catalog Update,17,33.7167
+off,Catalog Update,18,42.5551
+off,Catalog Update,19,47.7595
+off,Catalog Update,20,58.5951
+off,Query After Update,1,14.8354
+off,Query After Update,2,14.3568
+off,Query After Update,3,20.7264
+off,Query After Update,4,14.7058
+off,Query After Update,5,33.7007
+off,Query After Update,6,10.3036
+off,Query After Update,7,9.88
+off,Query After Update,8,10.535
+off,Query After Update,9,15.0838
+off,Query After Update,10,7.5659
+off,Query After Update,11,10.0362
+off,Query After Update,12,16.6518
+off,Query After Update,13,16.1595
+off,Query After Update,14,15.512
+off,Query After Update,15,14.8774
+off,Query After Update,16,18.0912
+off,Query After Update,17,16.941
+off,Query After Update,18,17.6078
+off,Query After Update,19,14.4123
+off,Query After Update,20,32.5559
+off,Repeated Query,1,16.239
+off,Repeated Query,2,14.6326
+off,Repeated Query,3,13.6636
+off,Repeated Query,4,46.7059
+off,Repeated Query,5,17.371
+off,Repeated Query,6,10.6533
+off,Repeated Query,7,7.741
+off,Repeated Query,8,28.2108
+off,Repeated Query,9,12.5924
+off,Repeated Query,10,7.5025
+off,Repeated Query,11,10.6258
+off,Repeated Query,12,12.7223
+off,Repeated Query,13,17.0445
+off,Repeated Query,14,15.1536
+off,Repeated Query,15,13.5266
+off,Repeated Query,16,19.9248
+off,Repeated Query,17,18.6062
+off,Repeated Query,18,18.7485
+off,Repeated Query,19,13.7779
+off,Repeated Query,20,14.1488

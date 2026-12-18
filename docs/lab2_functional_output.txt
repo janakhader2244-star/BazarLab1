@@ -1,0 +1,139 @@
+Bazar.com — Lab 2 Functional Test Output
+Recorded 17 December 2026
+
+This file contains selected excerpts from the actual terminal output recorded
+during development and testing. Unrelated startup and repeated HTTP log lines
+have been omitted. The full concurrency and performance results are saved
+separately in the docs directory.
+
+1. Container replication
+
+> docker compose ps
+NAME                   SERVICE    STATUS
+bazarlab1-catalog1-1    catalog1   Up 6 seconds
+bazarlab1-catalog2-1    catalog2   Up 6 seconds
+bazarlab1-frontend-1    frontend   Up 5 seconds
+bazarlab1-order1-1      order1     Up 5 seconds
+bazarlab1-order2-1      order2     Up 6 seconds
+
+(The NAME, SERVICE and STATUS columns are extracted from the original output.)
+
+2. Round-robin load balancing
+
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":5,"title":"RPCs for Noobs"}
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":5,"title":"RPCs for Noobs"}
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":5,"title":"RPCs for Noobs"}
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":5,"title":"RPCs for Noobs"}
+
+> docker compose logs frontend
+frontend-1  | [LOAD BALANCER] GET http://catalog1:5001/info/2
+frontend-1  | [LOAD BALANCER] GET http://catalog2:5001/info/2
+frontend-1  | [LOAD BALANCER] GET http://catalog1:5001/info/2
+frontend-1  | [LOAD BALANCER] GET http://catalog2:5001/info/2
+
+3. New catalog entry, search and caching
+
+> curl http://localhost:5000/info/5
+{"price":45.0,"quantity":15,"title":"How to finish Project 3 on time"}
+
+> curl http://localhost:5000/search/distributed%20systems
+[{"id":1,"title":"How to get a good grade in DOS in 40 minutes a day"},{"id":2,"title":"RPCs for Noobs"},{"id":5,"title":"How to finish Project 3 on time"}]
+
+> docker compose logs frontend
+frontend-1  | [CACHE MISS] info:2
+frontend-1  | [LOAD BALANCER] GET http://catalog1:5001/info/2
+frontend-1  | [CACHE STORE] info:2
+frontend-1  | [CACHE HIT] info:2
+frontend-1  | [CACHE MISS] info:5
+frontend-1  | [LOAD BALANCER] GET http://catalog2:5001/info/5
+frontend-1  | [CACHE STORE] info:5
+frontend-1  | [CACHE HIT] info:5
+frontend-1  | [CACHE HIT] info:2
+frontend-1  | [CACHE MISS] search:distributed systems
+frontend-1  | [LOAD BALANCER] GET http://catalog1:5001/search/distributed%20systems
+frontend-1  | [CACHE STORE] search:distributed systems
+frontend-1  | [CACHE HIT] search:distributed systems
+
+4. Cache invalidation and catalog replication
+
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":5,"title":"RPCs for Noobs"}
+
+> curl -X PUT http://localhost:5001/update/2 -H "Content-Type: application/json" -d "{\"quantity_change\":3}"
+{"invalidation_ms":5.096,"item_id":2,"message":"Book updated successfully","price":50.0,"quantity":8}
+
+> curl http://localhost:5001/info/2
+{"price":50.0,"quantity":8,"title":"RPCs for Noobs"}
+
+> curl http://localhost:5003/info/2
+{"price":50.0,"quantity":8,"title":"RPCs for Noobs"}
+
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":8,"title":"RPCs for Noobs"}
+
+> docker compose logs frontend
+frontend-1  | [CACHE MISS] info:2
+frontend-1  | [LOAD BALANCER] GET http://catalog1:5001/info/2
+frontend-1  | [CACHE STORE] info:2
+frontend-1  | [CACHE HIT] info:2
+frontend-1  | [CACHE INVALIDATE] info:2
+frontend-1  | [UPDATE COMPLETE] info:2
+frontend-1  | [CACHE MISS] info:2
+frontend-1  | [LOAD BALANCER] GET http://catalog2:5001/info/2
+frontend-1  | [CACHE STORE] info:2
+frontend-1  | [CACHE HIT] info:2
+
+> docker compose logs catalog1 catalog2
+catalog2-1  | [REPLICA UPDATED] Book 2
+catalog1-1  | [INVALIDATION] Book 2: 5.096 ms
+catalog1-1  | [REPLICATION SUCCESS] Book 2
+
+5. Order replication and purchase-triggered invalidation
+
+> curl -X POST http://localhost:5000/purchase/2
+{"item_id":2,"message":"Purchase successful","order_id":1,"title":"RPCs for Noobs"}
+
+> curl -X POST http://localhost:5000/purchase/2
+{"item_id":2,"message":"Purchase successful","order_id":2,"title":"RPCs for Noobs"}
+
+> curl http://localhost:5001/info/2
+{"price":50.0,"quantity":6,"title":"RPCs for Noobs"}
+
+> curl http://localhost:5003/info/2
+{"price":50.0,"quantity":6,"title":"RPCs for Noobs"}
+
+> curl http://localhost:5000/info/2
+{"price":50.0,"quantity":6,"title":"RPCs for Noobs"}
+
+> curl http://localhost:5002/orders
+[{"created_at":"2026-12-17 19:39:08","item_id":2,"order_id":1,"title":"RPCs for Noobs"},{"created_at":"2026-12-17 19:39:19","item_id":2,"order_id":2,"title":"RPCs for Noobs"}]
+
+> curl http://localhost:5004/orders
+[{"created_at":"2026-12-17 19:39:08","item_id":2,"order_id":1,"title":"RPCs for Noobs"},{"created_at":"2026-12-17 19:39:19","item_id":2,"order_id":2,"title":"RPCs for Noobs"}]
+
+> docker compose logs frontend
+frontend-1  | [LOAD BALANCER] POST http://order1:5002/purchase/2
+frontend-1  | [CACHE INVALIDATE] info:2
+frontend-1  | [UPDATE COMPLETE] info:2
+frontend-1  | [LOAD BALANCER] POST http://order2:5002/purchase/2
+frontend-1  | [CACHE INVALIDATE] info:2
+frontend-1  | [UPDATE COMPLETE] info:2
+frontend-1  | [CACHE MISS] info:2
+frontend-1  | [LOAD BALANCER] GET http://catalog2:5001/info/2
+frontend-1  | [CACHE STORE] info:2
+
+> docker compose logs order1 order2
+order2-1  | [ORDER REPLICA UPDATED] Order 1
+order2-1  | [ORDER REPLICA UPDATED] Order 2
+order2-1  | [PURCHASE SUCCESS] Order 2: RPCs for Noobs
+order1-1  | [ORDER REPLICATION SUCCESS] Order 1
+order1-1  | [PURCHASE SUCCESS] Order 1: RPCs for Noobs
+order1-1  | [ORDER REPLICATION SUCCESS] Order 2
+
+See consistency_test_output.txt for the concurrent purchase test,
+performance_on_output.txt and performance_off_output.txt for the benchmarks,
+and the CSV files and PNG graphs for the experimental measurements.

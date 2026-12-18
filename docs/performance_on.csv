@@ -1,0 +1,8 @@
+Experiment,Requests,Average (ms),Minimum (ms),Maximum (ms)
+Book Info Query,100,7.9706,3.8672,37.0921
+Search Query,100,5.1292,3.7807,27.9302
+Purchase,20,82.6274,53.5272,146.5581
+Cache Invalidation,20,5.4239,3.098,7.369
+Catalog Update,20,48.0827,19.8918,142.5874
+Query After Update,20,15.7115,8.381,30.3453
+Repeated Query,20,10.1928,4.2672,26.5548

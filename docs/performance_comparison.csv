@@ -1,0 +1,8 @@
+Operation,With Cache (ms),Without Cache (ms),Improvement (%)
+Book Info Query,7.9706,16.0422,50.31
+Search Query,5.1292,16.4236,68.77
+Purchase,82.6274,81.1427,-1.83
+Cache Invalidation,5.4239,4.8754,-11.25
+Catalog Update,48.0827,63.7152,24.53
+Query After Update,15.7115,16.2269,3.18
+Repeated Query,10.1928,16.4796,38.15

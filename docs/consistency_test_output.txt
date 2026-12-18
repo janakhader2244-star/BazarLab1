@@ -1,0 +1,25 @@
+=== CONCURRENT CONSISTENCY TEST ===
+Initial stock: 6
+Concurrent purchase requests: 8
+Request 1: HTTP 200 - {'item_id': 2, 'message': 'Purchase successful', 'order_id': 9, 'title': 'RPCs for Noobs'}
+Request 2: HTTP 200 - {'item_id': 2, 'message': 'Purchase successful', 'order_id': 12, 'title': 'RPCs for Noobs'}
+Request 3: HTTP 200 - {'item_id': 2, 'message': 'Purchase successful', 'order_id': 11, 'title': 'RPCs for Noobs'}
+Request 4: HTTP 409 - {'error': 'Out of stock'}
+Request 5: HTTP 200 - {'item_id': 2, 'message': 'Purchase successful', 'order_id': 14, 'title': 'RPCs for Noobs'}
+Request 6: HTTP 409 - {'error': 'Out of stock'}
+Request 7: HTTP 200 - {'item_id': 2, 'message': 'Purchase successful', 'order_id': 13, 'title': 'RPCs for Noobs'}
+Request 8: HTTP 200 - {'item_id': 2, 'message': 'Purchase successful', 'order_id': 10, 'title': 'RPCs for Noobs'}
+
+=== TEST RESULTS ===
+Successful purchases: 6
+Rejected purchases: 2
+Catalog 1 stock: 0
+Catalog 2 stock: 0
+Frontend stock: 0
+Catalog consistency: PASSED
+Cache consistency: PASSED
+Overselling prevention: PASSED
+Order replication consistency: PASSED
+Inventory restored: 6
+
+ALL CONSISTENCY TESTS PASSED
